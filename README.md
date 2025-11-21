@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+
+
+
+![Tsehla GitHub stats](https://github-readme-stats.vercel.app/api?username=tsehla&show_icons=true&theme=cobalt)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tsehla&layout=compact&theme=cobalt)](https://github.com/anuraghazra/github-readme-stats)
+
+
 <!--
 **Tsehla/tsehla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
