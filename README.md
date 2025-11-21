@@ -1,10 +1,10 @@
-## Hi there 👋
+<!-- ## Hi there 👋 -->
 
 
 
 
-![Tsehla GitHub stats](https://github-readme-stats.vercel.app/api?username=tsehla&show_icons=true&theme=cobalt)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tsehla&layout=compact&theme=cobalt)](https://github.com/anuraghazra/github-readme-stats)
+![Tsehla GitHub stats](https://github-readme-stats-1umf.vercel.app/api?username=tsehla&show_icons=true&theme=cobalt) <br>
+[![Top Langs](https://github-readme-stats-1umf.vercel.app/api/top-langs/?username=tsehla&layout=compact&theme=cobalt)](https://github.com/anuraghazra/github-readme-stats)
 
 
 <!--
@@ -20,4 +20,6 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+
+main repo https://github.com/anuraghazra/github-readme-stats?tab=readme-ov-file#deploy-on-your-own
 -->
